@@ -127,6 +127,12 @@ var sites = [
     nsfw: false,
     img: "https://neos21.net/about/banner-200x40-01.png",
   },
+  {
+    name: "はらぺこまぁち【健全】",
+    url: "https://hrpk.yukitoyath.jp/g/",
+    nsfw: false,
+    img: "https://gebecy.github.io/web10unite/img/banner_g.jpg",
+  },
 ];
 
 //the name of the ring
