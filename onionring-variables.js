@@ -38,12 +38,6 @@ var sites = [
     img: "https://gebecy.github.io/web10unite/img/bana.png",
   },
   {
-    name: "Alioth Note",
-    url: "https://aliothnote.com/",
-    nsfw: false,
-    img: "https://aliothnote.com/img/noteb.png",
-  },
-  {
     name: "無病息災",
     url: "https://goodlife19.netlify.app/",
     nsfw: false,
@@ -132,6 +126,12 @@ var sites = [
     url: "https://hrpk.yukitoyath.jp/g/",
     nsfw: false,
     img: "https://gebecy.github.io/web10unite/img/banner_g.jpg",
+  },
+  {
+    name: "黒糖丸部屋のほめぱげ",
+    url: "https://sumo.bibanana.com/",
+    nsfw: false,
+    img: "https://sumo.bibanana.com/banner.png",
   },
 ];
 
