@@ -133,6 +133,12 @@ var sites = [
     nsfw: false,
     img: "https://sumo.bibanana.com/banner.png",
   },
+  {
+    name: "shoggi",
+    url: "https://www.cybersoda.blog/u/shoggi/",
+    nsfw: false,
+    img: "https://gebecy.github.io/web10unite/img/nobanner.webp",
+  },
 ];
 
 //the name of the ring
