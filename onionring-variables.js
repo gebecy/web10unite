@@ -139,6 +139,12 @@ var sites = [
     nsfw: false,
     img: "https://gebecy.github.io/web10unite/img/nobanner.webp",
   },
+  {
+    name: "るるせなーれ",
+    url: "https://rrsenale.com/",
+    nsfw: false,
+    img: "https://rrsenale.com/wp-content/uploads/2025/02/72ea58f3ccebb1dee0ebbe46790c9817.jpg",
+  },
 ];
 
 //the name of the ring
