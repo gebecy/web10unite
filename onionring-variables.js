@@ -32,12 +32,6 @@ var sites = [
     img: "https://gebecy.github.io/web10unite/img/enobnr.png",
   },
   {
-    name: "ドギマギふんたぢ～",
-    url: "https://nohona.verse.jp/",
-    nsfw: false,
-    img: "https://gebecy.github.io/web10unite/img/bana.png",
-  },
-  {
     name: "無病息災",
     url: "https://goodlife19.netlify.app/",
     nsfw: false,
@@ -144,6 +138,12 @@ var sites = [
     url: "https://rrsenale.com/",
     nsfw: false,
     img: "https://rrsenale.com/wp-content/uploads/2025/02/72ea58f3ccebb1dee0ebbe46790c9817.jpg",
+  },
+  {
+    name: "ao",
+    url: "https://aozzz.blogspot.com/",
+    nsfw: false,
+    img: "https://gebecy.github.io/web10unite/img/nobanner.webp",
   },
 ];
 
