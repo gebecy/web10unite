@@ -116,12 +116,6 @@ var sites = [
     img: "https://neos21.net/about/banner-200x40-01.png",
   },
   {
-    name: "はらぺこまぁち【健全】",
-    url: "https://hrpk.yukitoyath.jp/g/",
-    nsfw: false,
-    img: "https://gebecy.github.io/web10unite/img/banner_g.jpg",
-  },
-  {
     name: "黒糖丸部屋のほめぱげ",
     url: "https://sumo.bibanana.com/",
     nsfw: false,
